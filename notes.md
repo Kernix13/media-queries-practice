@@ -12,7 +12,7 @@ Instructions:
 VIDEO: CSS Media Queries & Responsive Web Design tutorial for Beginners
 
 - https://youtu.be/69IbzTWg5PM - 27 mins
-- most often you look at the browser viewport width
+- Most often you look at the browser viewport width
 - The following element is necessary to allow for responsive designs:
   - `<meta name="viewport" content="width=device-width, initial-scale=1.0">`
 - CSS media query syntax:
@@ -23,13 +23,13 @@ VIDEO: CSS Media Queries & Responsive Web Design tutorial for Beginners
 }
 ```
 
-- there are many different conditions you can use
-- `min-width` -> "starting from..." - mobile-first
-- `max-width` -> "up to..."
+- There are many different conditions you can use
+- `min-width` -> mobile-first: "starting from...and continuing..."
+- `max-width` -> "up to...and stopping"
 - Other condition examples:
   - `orientation: landscape`
   - `min-aspect-ratio: 16/9`
-- radial-gradient(): starts from the center
+- `radial-gradient()`: starts from the center
 
 ## Common Media Query breakpoints:
 
@@ -46,40 +46,42 @@ VIDEO: CSS Media Queries & Responsive Web Design tutorial for Beginners
 | Breakpoint | Description |
 | ---------- | ----------- |
 | < 576px    | xs          |
-| >=576px    | small       |
-| >=768px    | medium      |
-| >=992px    | large       |
-| >=1200px   | xl          |
-| >=1400px   | 2xl         |
+| >= 576px   | small       |
+| >= 768px   | medium      |
+| >= 992px   | large       |
+| >= 1200px  | xl          |
+| >= 1400px  | 2xl         |
 
 ## Tailwind breakpoints:
 
 | Breakpoint | Description |
 | ---------- | ----------- |
 | < 640px    | xs          |
-| >=640px    | small       |
-| >=768px    | medium      |
-| >=1024px   | large       |
-| >=1280px   | xl          |
-| >=1536px   | 2xl         |
+| >= 640px   | small       |
+| >= 768px   | medium      |
+| >= 1024px  | large       |
+| >= 1280px  | xl          |
+| >= 1536px  | 2xl         |
 
 ## Breakpoints from my research
 
-| Breakpoint | Above?              |
-| ---------- | ------------------- |
-| <= 359px   | ignore below 360    |
-| >=360      | No                  |
-| >=375      | No                  |
-| >=414      | No                  |
-| >=601      | No                  |
-| >=768      | All 3               |
-| >=800      | No                  |
-| >=816      | No                  |
-| >=992      | Bootstrap, Tailwind |
-| >=1100     | No                  |
-| >=1280     | Bootstrap, Tailwind |
-| >=1366     | No                  |
-| >=1440     | No                  |
-| >=1536     | Tailwind            |
-| >=1600     | No                  |
-| >=1920     | No                  |
+| Breakpoint | In above tables?             |
+| ---------: | :--------------------------- |
+|   <= 359px | **Ignore** below 360:        |
+|            | _only Opera Mini or_         |
+|            | _devices like smart watches_ |
+|     >= 360 | No                           |
+|     >= 375 | No                           |
+|     >= 414 | No                           |
+|     >= 601 | No                           |
+|     >= 768 | All 3                        |
+|     >= 800 | No                           |
+|     >= 816 | No                           |
+|     >= 992 | Bootstrap, Tailwind          |
+|    >= 1100 | No                           |
+|    >= 1280 | Bootstrap, Tailwind          |
+|    >= 1366 | No                           |
+|    >= 1440 | No                           |
+|    >= 1536 | Tailwind                     |
+|    >= 1600 | No                           |
+|    >= 1920 | No                           |
